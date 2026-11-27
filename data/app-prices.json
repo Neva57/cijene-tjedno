@@ -2,31 +2,31 @@
  "chains": {
   "lidl": {
    "name": "Lidl",
-   "date": "2026-11-16",
+   "date": "2026-11-27",
    "items": {
     "mlijeko": {
-     "n": "Trajno mlijeko 1,5%",
+     "n": "Trajno mlijeko 1,5% · zamjena",
      "pk": 1000,
      "pp": 0.95,
-     "id": "0003979"
+     "id": "3979"
     },
     "svjezi_sir": {
-     "n": "Svježi sir 0% m.m.",
-     "pk": 500,
-     "pp": 1.69,
-     "id": "0029830"
+     "n": "XXL Svježi sir 25% m.m. · zamjena",
+     "pk": 1000,
+     "pp": 2.89,
+     "id": "1295"
     },
     "jaja": {
-     "n": "PERFA Jaja podni uzgoj razred M",
+     "n": "BIO \"Perfa Najsretnija jaja\" · zamjena",
      "pk": 15,
-     "pp": 2.25,
-     "id": "6908671"
+     "pp": 2.79,
+     "id": "6907307"
     },
     "sunka": {
-     "n": "Šunka narezak",
-     "pk": 100,
-     "pp": 1.09,
-     "id": "0006391"
+     "n": "Dimljena šunka s kosti, cca. 6kg · zamjena",
+     "pk": 6000,
+     "pp": 5.49,
+     "id": "6904437"
     },
     "feta": {
      "n": "Feta sir",
@@ -35,10 +35,10 @@
      "id": "6211913"
     },
     "vrhnje": {
-     "n": "Dukat kiselo vrhnje 12%, 200g",
-     "pk": 200,
-     "pp": 0.94,
-     "id": "0001560"
+     "n": "Meggle kiselo vrhnje 12% · zamjena",
+     "pk": 1000,
+     "pp": 3.59,
+     "id": "6909651"
     },
     "kefir": {
      "n": "Kefir 3,5%",
@@ -53,23 +53,23 @@
      "id": "6908236"
     },
     "grcki": {
-     "n": "Grčki jogurt SK4",
+     "n": "Grčki jogurt SK4 · u malo poslovnica",
      "pk": 500,
      "pp": 1.99,
      "id": "1012743"
     },
     "piletina": {
-     "n": "Svježi pileći zabatak, cca. 500g",
+     "n": "Svježi pileći zabatak, cca. 500g · zamjena",
      "loose": 1,
      "st": 100,
      "perKg": 3.99,
-     "id": "0006675"
+     "id": "6675"
     },
     "mljeveno": {
-     "n": "Mljeveno miješano meso XXL, 1kg",
+     "n": "Mljeveno miješano meso XXL, 1kg · zamjena",
      "pk": 1000,
-     "pp": 5.19,
-     "id": "0004935"
+     "pp": 4.99,
+     "id": "4935"
     },
     "oslic": {
      "n": "Filet oslića, Hubbsi",
@@ -80,175 +80,175 @@
     "pastrva": {
      "n": "Svježa gacka pastrva",
      "pk": 550,
-     "pp": 5.19,
+     "pp": 4.39,
      "id": "6907065"
     },
     "sardine": {
-     "n": "Sardina u suncokretovom ulju",
+     "n": "Eva Sardine u biljnom ulju · zamjena",
      "pk": 3,
-     "pp": 2.79,
-     "id": "0144303"
+     "pp": 2.49,
+     "id": "6907224"
     },
     "tuna": {
-     "n": "Tuna",
+     "n": "Dimljena tuna SK2 · zamjena",
      "pk": 1,
-     "pp": 1.09,
-     "id": "0160128"
+     "pp": 2.39,
+     "id": "6210738"
     },
     "kruh": {
-     "n": "Integralni raženi kruh",
+     "n": "Integralni raženi kruh · zamjena",
      "pk": 500,
      "pp": 1.29,
-     "id": "0022693"
+     "id": "22693"
     },
     "krumpir": {
-     "n": "Krumpir 2kg",
-     "pk": 2000,
-     "pp": 1.29,
-     "id": "0083224"
+     "n": "Krumpir 5kg · zamjena",
+     "pk": 5000,
+     "pp": 3.99,
+     "id": "83228"
     },
     "riza": {
-     "n": "Riža dugozrnata 5% loma",
-     "pk": 1000,
-     "pp": 1.59,
-     "id": "0003941"
+     "n": "Riža dugozrnata XXL · zamjena",
+     "pk": 3000,
+     "pp": 3.09,
+     "id": "8534"
     },
     "tjestenina": {
-     "n": "Integralni špageti HWG",
-     "pk": 500,
-     "pp": 0.89,
-     "id": "0022427"
+     "n": "Integralno brašno · zamjena",
+     "pk": 1000,
+     "pp": 0.99,
+     "id": "6907612"
     },
     "zob": {
-     "n": "Zobene pahuljice mekane",
+     "n": "Bio zobene pahuljice · zamjena",
      "pk": 500,
-     "pp": 0.75,
-     "id": "0019661"
+     "pp": 1.29,
+     "id": "134634"
     },
     "krekeri": {
-     "n": "Krekeri",
+     "n": "Krekeri · zamjena",
      "pk": 100,
-     "pp": 0.69,
-     "id": "0129376"
+     "pp": 0.79,
+     "id": "129376"
     },
     "leca": {
-     "n": "Leća SK1",
-     "pk": 500,
-     "pp": 0.99,
-     "id": "0004964"
+     "n": "Svježa pileća leđa, cca. 750g · zamjena",
+     "pk": 1000,
+     "pp": 1.69,
+     "id": "6457"
     },
     "rajcica": {
-     "n": "Rajčica grappolo",
+     "n": "Rajčica grappolo · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 1.79,
-     "id": "0082465"
+     "perKg": 2.49,
+     "id": "82465"
     },
     "rajcica_p": {
-     "n": "Pasirana rajčica 8,5 Brix",
-     "pk": 500,
-     "pp": 0.99,
-     "id": "0002490"
+     "n": "Pasirana rajčica · zamjena",
+     "pk": 1000,
+     "pp": 1.39,
+     "id": "9001893"
     },
     "krastavac": {
-     "n": "Krastavac",
+     "n": "Krastavac · zamjena",
      "loose": 1,
      "st": 100,
      "perKg": 1.59,
-     "id": "0082225"
+     "id": "82225"
     },
     "tikvice": {
-     "n": "Tikvica",
+     "n": "Tikvica · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 1.69,
-     "id": "0082345"
+     "perKg": 1.19,
+     "id": "82345"
     },
     "mrkva": {
-     "n": "Mrkva rinfuza",
+     "n": "Mrkva rinfuza · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 0.49,
-     "id": "0082755"
+     "perKg": 0.79,
+     "id": "82755"
     },
     "mahune": {
-     "n": "Mlade mahune",
-     "pk": 460,
-     "pp": 2.25,
-     "id": "0029409"
+     "n": "Zelene mahune, duboko smrznute · zamjena",
+     "pk": 1000,
+     "pp": 2.35,
+     "id": "4908"
     },
     "blitva": {
-     "n": "Blitva",
+     "n": "Blitva · zamjena",
      "pk": 500,
      "pp": 1.79,
-     "id": "0082101"
+     "id": "82101"
     },
     "brokula": {
-     "n": "Brokula 500g",
+     "n": "Brokula 500g · zamjena",
      "pk": 500,
-     "pp": 1.49,
-     "id": "0082904"
+     "pp": 0.89,
+     "id": "82904"
     },
     "kupus": {
-     "n": "Kupus bijeli",
+     "n": "Kupus bijeli 15kg · zamjena",
      "loose": 1,
      "st": 500,
-     "perKg": 0.69,
-     "id": "0082955"
+     "perKg": 8.95,
+     "id": "82958"
     },
     "salata": {
-     "n": "Salata kristal",
+     "n": "Salata kristal · zamjena",
      "pk": 1,
      "pp": 0.89,
-     "id": "0082055"
+     "id": "82055"
     },
     "luk": {
-     "n": "Luk crveni 1kg",
+     "n": "Luk crveni 1kg · zamjena",
      "pk": 1000,
      "pp": 0.79,
-     "id": "0083331"
+     "id": "83331"
     },
     "cesnjak": {
-     "n": "Češnjak",
+     "n": "Češnjak · zamjena",
      "pk": 5,
      "pp": 1.39,
-     "id": "0082712"
+     "id": "82712"
     },
     "jabuka": {
-     "n": "Jabuka zelena Zlatni delišes",
+     "n": "Jabuka crvena Akcija · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 1.69,
-     "id": "0080185"
+     "perKg": 0.99,
+     "id": "80254"
     },
     "kruska": {
-     "n": "Kruška rinfuza",
+     "n": "Kruška 1kg · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 1.29,
-     "id": "0080275"
+     "perKg": 1.89,
+     "id": "80281"
     },
     "naranca": {
-     "n": "Naranča",
+     "n": "Naranča 3kg · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 1.09,
-     "id": "0080135"
+     "perKg": 3.69,
+     "id": "80143"
     },
     "mandarine": {
-     "n": "Mandarina 750g",
-     "pk": 750,
-     "pp": 2.29,
-     "id": "0080117"
+     "n": "Mandarina 2kg · zamjena",
+     "pk": 2000,
+     "pp": 1.89,
+     "id": "80105"
     },
     "borovnice": {
-     "n": "Smrznute borovnice",
+     "n": "Smrznute borovnice · zamjena",
      "pk": 500,
      "pp": 4.19,
-     "id": "0173945"
+     "id": "173945"
     },
     "ulje_m": {
-     "n": "Ekstra djevičansko maslinovo ulje",
+     "n": "Ekstra djevičansko maslinovo ulje · u malo poslovnica",
      "pk": 1000,
      "pp": 4.89,
      "id": "6910329"
@@ -260,10 +260,10 @@
      "id": "6906127"
     },
     "bademi": {
-     "n": "Bademi",
+     "n": "Bademi · zamjena",
      "pk": 200,
      "pp": 2.99,
-     "id": "0123652"
+     "id": "123652"
     },
     "orasi": {
      "n": "Orah jezgra, 500g",
@@ -274,32 +274,32 @@
     "ljesnjaci": {
      "n": "Lješnjak jezgra, 500g",
      "pk": 500,
-     "pp": 9.99,
+     "pp": 7.99,
      "id": "6908936"
     },
     "masline": {
-     "n": "Zelene masline",
+     "n": "Zelene masline · u malo poslovnica",
      "pk": 400,
-     "pp": 1.89,
+     "pp": 2.19,
      "id": "6000150"
     },
     "chia": {
-     "n": "Bio Chia sjemenke",
+     "n": "Bio Chia sjemenke · zamjena",
      "pk": 300,
      "pp": 2.75,
-     "id": "0139011"
+     "id": "139011"
     },
     "limun": {
-     "n": "Limun 500g",
+     "n": "Limun · zamjena",
      "pk": 4,
-     "pp": 0.89,
-     "id": "0080170"
+     "pp": 1.49,
+     "id": "80160"
     }
    }
   },
   "kaufland": {
    "name": "Kaufland",
-   "date": "2026-11-19",
+   "date": "2026-11-27",
    "items": {
     "mlijeko": {
      "n": "KLC.Trajno mlijeko1,5%m.m.1L",
@@ -310,13 +310,13 @@
     "svjezi_sir": {
      "n": "KLC.Sir svježi posni 7% m.m. 500g",
      "pk": 500,
-     "pp": 1.69,
+     "pp": 1.39,
      "id": "00137282"
     },
     "jaja": {
      "n": "Balticovo Jaja svj.M podni uzgoj 10/1_OC",
      "pk": 10,
-     "pp": 1.59,
+     "pp": 2.21,
      "id": "20893551"
     },
     "sunka": {
@@ -372,7 +372,7 @@
     "mljeveno": {
      "n": "KPur. Miješano mljeveno meso 850 g",
      "pk": 850,
-     "pp": 4.89,
+     "pp": 5.99,
      "id": "00098484"
     },
     "oslic": {
@@ -414,7 +414,7 @@
     "riza": {
      "n": "KLC.Riža dugog zrna 1 kg_OC",
      "pk": 1000,
-     "pp": 1.29,
+     "pp": 1.59,
      "id": "00119501"
     },
     "tjestenina": {
@@ -451,14 +451,14 @@
     "rajcica_p": {
      "n": "KLC.Rajčica pasirana 500g_OC",
      "pk": 500,
-     "pp": 0.7,
+     "pp": 0.49,
      "id": "20797679"
     },
     "krastavac": {
      "n": "Krastavac",
      "loose": 1,
      "st": 100,
-     "perKg": 1.59,
+     "perKg": 1.69,
      "id": "09700739"
     },
     "tikvice": {
@@ -482,7 +482,7 @@
      "id": "00097013"
     },
     "blitva": {
-     "n": "Blitva vezica 500g · u malo poslovnica",
+     "n": "Blitva vezica 500g",
      "pk": 500,
      "pp": 1.79,
      "id": "00034319"
@@ -497,7 +497,7 @@
      "n": "Kupus_OC",
      "loose": 1,
      "st": 500,
-     "perKg": 0.69,
+     "perKg": 0.49,
      "id": "09700744"
     },
     "salata": {
@@ -535,7 +535,7 @@
     "naranca": {
      "n": "Naranča 2kg mrežica",
      "pk": 2000,
-     "pp": 1.99,
+     "pp": 2.48,
      "id": "09700901"
     },
     "mandarine": {
@@ -554,7 +554,7 @@
     "ulje_m": {
      "n": "KLC.Maslinovo ulje extra djev.0,75L",
      "pk": 750,
-     "pp": 4.19,
+     "pp": 5.99,
      "id": "20668800"
     },
     "ulje": {
@@ -590,5 +590,5 @@
    }
   }
  },
- "date": "2026-11-19"
+ "date": "2026-11-27"
 }
