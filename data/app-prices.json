@@ -2,7 +2,7 @@
  "chains": {
   "lidl": {
    "name": "Lidl",
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "items": {
     "mlijeko": {
      "n": "Trajno mlijeko 1,5% · zamjena",
@@ -13,7 +13,7 @@
     "svjezi_sir": {
      "n": "XXL Svježi sir 25% m.m. · zamjena",
      "pk": 1000,
-     "pp": 2.89,
+     "pp": 2.35,
      "id": "1295"
     },
     "jaja": {
@@ -68,7 +68,7 @@
     "mljeveno": {
      "n": "Mljeveno miješano meso XXL, 1kg · zamjena",
      "pk": 1000,
-     "pp": 4.99,
+     "pp": 5.99,
      "id": "4935"
     },
     "oslic": {
@@ -80,7 +80,7 @@
     "pastrva": {
      "n": "Svježa gacka pastrva",
      "pk": 550,
-     "pp": 4.39,
+     "pp": 5.19,
      "id": "6907065"
     },
     "sardine": {
@@ -110,7 +110,7 @@
     "riza": {
      "n": "Riža dugozrnata XXL · zamjena",
      "pk": 3000,
-     "pp": 3.09,
+     "pp": 3.18,
      "id": "8534"
     },
     "tjestenina": {
@@ -141,7 +141,7 @@
      "n": "Rajčica grappolo · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 2.49,
+     "perKg": 1.79,
      "id": "82465"
     },
     "rajcica_p": {
@@ -161,7 +161,7 @@
      "n": "Tikvica · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 1.19,
+     "perKg": 1.39,
      "id": "82345"
     },
     "mrkva": {
@@ -199,7 +199,7 @@
     "salata": {
      "n": "Salata kristal · zamjena",
      "pk": 1,
-     "pp": 0.89,
+     "pp": 0.59,
      "id": "82055"
     },
     "luk": {
@@ -215,11 +215,11 @@
      "id": "82712"
     },
     "jabuka": {
-     "n": "Jabuka crvena Akcija · zamjena",
+     "n": "Jabuka crvena 2kg · zamjena",
      "loose": 1,
      "st": 100,
-     "perKg": 0.99,
-     "id": "80254"
+     "perKg": 2.19,
+     "id": "80230"
     },
     "kruska": {
      "n": "Kruška 1kg · zamjena",
@@ -234,12 +234,6 @@
      "st": 100,
      "perKg": 3.69,
      "id": "80143"
-    },
-    "mandarine": {
-     "n": "Mandarina 2kg · zamjena",
-     "pk": 2000,
-     "pp": 1.89,
-     "id": "80105"
     },
     "borovnice": {
      "n": "Smrznute borovnice · zamjena",
@@ -292,14 +286,14 @@
     "limun": {
      "n": "Limun · zamjena",
      "pk": 4,
-     "pp": 1.49,
+     "pp": 1.39,
      "id": "80160"
     }
    }
   },
   "kaufland": {
    "name": "Kaufland",
-   "date": "2026-11-27",
+   "date": "2026-12-04",
    "items": {
     "mlijeko": {
      "n": "KLC.Trajno mlijeko1,5%m.m.1L",
@@ -310,13 +304,13 @@
     "svjezi_sir": {
      "n": "KLC.Sir svježi posni 7% m.m. 500g",
      "pk": 500,
-     "pp": 1.39,
+     "pp": 1.69,
      "id": "00137282"
     },
     "jaja": {
      "n": "Balticovo Jaja svj.M podni uzgoj 10/1_OC",
      "pk": 10,
-     "pp": 2.21,
+     "pp": 2.39,
      "id": "20893551"
     },
     "sunka": {
@@ -341,7 +335,7 @@
     "vrhnje": {
      "n": "KLC.Vrhnje kiselo 12%m.m. 180g_OC",
      "pk": 180,
-     "pp": 0.65,
+     "pp": 0.49,
      "id": "20663039"
     },
     "kefir": {
@@ -372,7 +366,7 @@
     "mljeveno": {
      "n": "KPur. Miješano mljeveno meso 850 g",
      "pk": 850,
-     "pp": 5.99,
+     "pp": 4.89,
      "id": "00098484"
     },
     "oslic": {
@@ -451,7 +445,7 @@
     "rajcica_p": {
      "n": "KLC.Rajčica pasirana 500g_OC",
      "pk": 500,
-     "pp": 0.49,
+     "pp": 0.7,
      "id": "20797679"
     },
     "krastavac": {
@@ -497,7 +491,7 @@
      "n": "Kupus_OC",
      "loose": 1,
      "st": 500,
-     "perKg": 0.49,
+     "perKg": 0.69,
      "id": "09700744"
     },
     "salata": {
@@ -590,5 +584,5 @@
    }
   }
  },
- "date": "2026-11-27"
+ "date": "2026-12-04"
 }

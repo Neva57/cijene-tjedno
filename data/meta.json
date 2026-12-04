@@ -1,12 +1,12 @@
 {
  "lidl": {
-  "date": "2026-11-27",
+  "date": "2026-12-04",
   "stores": 116,
-  "products": 13204
+  "products": 13327
  },
  "kaufland": {
-  "date": "2026-11-27",
+  "date": "2026-12-04",
   "stores": 53,
-  "products": 36976
+  "products": 37100
  }
 }
